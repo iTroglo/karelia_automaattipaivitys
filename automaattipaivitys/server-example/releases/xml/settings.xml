@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+    <ui>
+        <theme>default</theme>
+        <language>en</language>
+        <window_size>
+            <width>800</width>
+            <height>600</height>
+        </window_size>
+    </ui>
+    <preferences>
+        <auto_save>true</auto_save>
+        <backup_count>5</backup_count>
+        <confirm_exit>true</confirm_exit>
+    </preferences>
+    <network>
+        <proxy_enabled>false</proxy_enabled>
+        <proxy_host></proxy_host>
+        <proxy_port>8080</proxy_port>
+    </network>
+</settings>

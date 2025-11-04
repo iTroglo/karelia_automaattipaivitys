@@ -1,0 +1,37 @@
+{
+  "enable_beta": false,
+  "update_url": "https://your-update-server.com",
+  "timeout": 30,
+  "retry_attempts": 3,
+  "update_strategy": "staged",
+  "file_types": {
+    "include_exe": true,
+    "include_xml": true
+  },
+  "servers": [
+    {
+      "name": "Main Production Server",
+      "base_url": "https://updates.example.com",
+      "username": "",
+      "password": "",
+      "folders": {
+        "exe_folder": "releases/exe",
+        "xml_folder": "releases/xml",
+        "beta_exe_folder": "beta/exe",
+        "beta_xml_folder": "beta/xml"
+      }
+    },
+    {
+      "name": "Secondary Server",
+      "base_url": "https://backup-updates.example.com",
+      "username": "admin",
+      "password": "your-password-here",
+      "folders": {
+        "exe_folder": "software/production",
+        "xml_folder": "configs/production",
+        "beta_exe_folder": "software/beta",
+        "beta_xml_folder": "configs/beta"
+      }
+    }
+  ]
+}

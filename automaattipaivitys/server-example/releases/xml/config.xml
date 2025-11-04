@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <version>1.2.3</version>
+    <database>
+        <server>localhost</server>
+        <port>1433</port>
+        <database>MyAppDB</database>
+        <timeout>30</timeout>
+    </database>
+    <logging>
+        <level>INFO</level>
+        <file>app.log</file>
+        <max_size>10MB</max_size>
+    </logging>
+    <features>
+        <auto_update>true</auto_update>
+        <debug_mode>false</debug_mode>
+        <telemetry>true</telemetry>
+    </features>
+</configuration>

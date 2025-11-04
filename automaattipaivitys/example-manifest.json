@@ -1,0 +1,34 @@
+{
+  "server_name": "Example Production Server",
+  "timestamp": "2023-11-04T15:30:00Z",
+  "files": [
+    {
+      "name": "MyVB6App.exe",
+      "version": "1.2.3",
+      "size": 2048576,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://updates.example.com/releases/exe/MyVB6App.exe"
+    },
+    {
+      "name": "DatabaseTool.exe",
+      "version": "2.1.0",
+      "size": 1536000,
+      "hash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "url": "https://updates.example.com/releases/exe/DatabaseTool.exe"
+    },
+    {
+      "name": "config.xml",
+      "version": "2023-11-04T15:25:00",
+      "size": 4096,
+      "hash": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78",
+      "url": "https://updates.example.com/releases/xml/config.xml"
+    },
+    {
+      "name": "settings.xml",
+      "version": "2023-11-04T14:20:00",
+      "size": 2048,
+      "hash": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db",
+      "url": "https://updates.example.com/releases/xml/settings.xml"
+    }
+  ]
+}

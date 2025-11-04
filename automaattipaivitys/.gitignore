@@ -1,0 +1,40 @@
+# Binaries
+automaattipaivitys
+automaattipaivitys.exe
+automaattipaivitys-linux
+automaattipaivitys-macos
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files
+test/
+tmp/
+*.tmp
+
+# Go module cache
+go.sum
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Config files (except examples)
+config.json
+
+# Logs
+*.log
+
+# Backup files
+*.backup
+
+# Distribution
+dist/
